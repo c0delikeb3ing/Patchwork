@@ -27,6 +27,8 @@
     "clientMods": [
         {"filename": "Essential_1-5-3_neoforge_1-21-1.jar", "link": "https://cdn.modrinth.com/data/k2ZPuTBm/versions/M4P8TCdl/Essential_1-5-3_neoforge_1-21-1.jar"},
         {"filename": "xaerominimap-neoforge-1.21.1-26.6.0.jar", "link": "https://cdn.modrinth.com/data/1bokaNcj/versions/irjR7dHk/xaerominimap-neoforge-1.21.1-26.6.0.jar"},
-        {"filename": "xaeroworldmap-neoforge-1.21.1-1.47.0.jar", "link": "https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar"}
+        {"filename": "xaeroworldmap-neoforge-1.21.1-1.47.0.jar", "link": "https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar"},
+        {"filename": "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar", "link": "https://cdn.modrinth.com/data/1eAoo2KR/versions/7TVdVtxF/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"},
+        {"filename": "controlify-3.0.1+lts+1.21.1-neoforge.jar", "link": "https://cdn.modrinth.com/data/DOUdJVEm/versions/RqsNKKLK/controlify-3.0.1%2Blts%2B1.21.1-neoforge.jar?mr_download_reason=standalone&mr_game_version=1.21.1&mr_loader=neoforge"}
     ]
 }
